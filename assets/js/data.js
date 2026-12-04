@@ -20,7 +20,7 @@
 
   /* ---------- 友情链接 ---------- */
   var FRIENDLINKS = [
-    { zh: "关于我们", en: "About Us", url: "about.html", descZh: "了解华展时代 · 专业展览服务机构", descEn: "Learn about Huazhan Times Exhibition", tag: "ABT" },
+    { zh: "国际智算生态博览会", en: "AI Computing Ecosystem Expo", url: "components-expo.html", descZh: "深圳国际电子元器件展览会 · 2027年10月27-29日", descEn: "Shenzhen Electronic Components Expo · Oct 27–29, 2027", tag: "AI" },
     { zh: "电子信息博览会", en: "CITE Expo", url: "cite.html", descZh: "中国电子信息博览会 · 参展服务", descEn: "China Information Technology Expo", tag: "CITE" },
     { zh: "高交会", en: "High-Tech Fair", url: "htc.html", descZh: "中国国际高新技术成果交易会", descEn: "China High-Tech Fair", tag: "HTC" },
     { zh: "AI 算力", en: "AI Computing", url: "ai-computing.html", descZh: "算力驱动智能时代 · 智算未来", descEn: "AI computing powers the intelligent era", tag: "AI" }
