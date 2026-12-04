@@ -110,7 +110,8 @@
   function renderFooter() {
     var navs = [["home", "navHome"], ["services", "navService"], ["exhibitions", "navShows"], ["about", "navWhy"], ["process", "navProcess"], ["contact", "navContact"]];
     $("#footNav").innerHTML = navs.map(function (n) { return '<a href="#' + n[0] + '">' + esc(t(n[1])) + "</a>"; }).join("");
-    $("#footServices").innerHTML = D.SERVICES.slice(0, 5).map(function (s) { return '<a href="#contact">' + esc(lang === "en" ? s.en : s.zh) + "</a>"; }).join("");
+    $("#footServices").innerHTML = D.SERVICES.slice(0, 5).map(function (s) { return '<a href="#contact">' + esc(lang === "en" ? s.en : s.zh) + "</a>"; }).join("") +
+      '<a href="#contact">' + (lang === "en" ? "Investment Promotion" : "招商引资") + "</a>";
     $("#footPartners").innerHTML = D.FRIENDLINKS.map(function (f) {
       var label = esc(lang === "en" ? f.en : f.zh);
       return f.static ? '<span class="foot-static">' + label + "</span>" : '<a href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">' + label + "</a>";
