@@ -117,7 +117,7 @@
       heroTypePrefix: "一站式", heroTypeWords: ["展位预订", "展位设计搭建", "广告制作", "签证办理"], heroTypeSuffix: "专家",
       heroDesc: "深耕展览行业十余年，为国内外企业提供从展位预订、创意设计到现场搭建、商务签证的一站式专业展览服务。",
       heroCta1: "浏览热门展会", heroCta2: "立即获取报价",
-      heroTrusted: "信赖之选 · 服务全球 500+ 参展企业",
+      heroTrusted: "信赖之选 · 服务全球 300+ 参展企业",
       scrollHint: "向下探索",
       statTitle: "用数据说话",
       svcKicker: "OUR SERVICES", svcTitle: "核心业务", svcSub: "五大业务板块，覆盖参展全流程",
@@ -143,7 +143,7 @@
       cPerson: "联系人", cPhone: "联系电话", cEmail: "电子邮箱", cWeb: "官方网站",
       cPersonVal: "刘春飞 / Mr. Liu",
       aboutTitle: "十余年专注，只为每一次精彩亮相",
-      aboutDesc: "深圳市华展时代展览有限公司深耕展览行业十余年，累计服务 500+ 场国内外展会，业务覆盖电子、半导体、新能源、汽车、生物医药等多个领域。我们以专业的策划团队、全球化的展会资源与贴心的一站式服务，助力中国企业走向世界，也助力海外品牌走进中国。",
+      aboutDesc: "深圳市华展时代展览有限公司深耕展览行业十余年，累计服务 300+ 场国内外展会，业务覆盖电子、半导体、新能源、汽车、生物医药等多个领域。我们以专业的策划团队、全球化的展会资源与贴心的一站式服务，助力中国企业走向世界，也助力海外品牌走进中国。",
       langLabel: "EN", hotline: "咨询热线", welcome: "欢迎访问 HUAZHAN-EXPO 官网"
     },
     en: {
@@ -155,7 +155,7 @@
       heroTypePrefix: "One-stop", heroTypeWords: ["Booth Booking", "Booth Design & Build", "Advertising", "Visa Services"], heroTypeSuffix: "Expert",
       heroDesc: "With over a decade in the industry, we provide one-stop exhibition services — from booth booking and creative design to on-site construction and business visas.",
       heroCta1: "Explore Exhibitions", heroCta2: "Get a Quote",
-      heroTrusted: "Trusted by 500+ exhibitors worldwide",
+      heroTrusted: "Trusted by 300+ exhibitors worldwide",
       scrollHint: "Scroll to explore",
       statTitle: "By the numbers",
       svcKicker: "OUR SERVICES", svcTitle: "Core Services", svcSub: "Five business lines covering the entire exhibiting process",
@@ -181,7 +181,7 @@
       cPerson: "Contact", cPhone: "Phone", cEmail: "E-mail", cWeb: "Website",
       cPersonVal: "Mr. Liu / 刘春飞",
       aboutTitle: "A Decade of Focus, Every Appearance Counts",
-      aboutDesc: "With over a decade in the exhibition industry, HUAZHAN-EXPO has served 500+ shows at home and abroad across electronics, semiconductors, new energy, automotive and biomedicine. With expert planners, global resources and one-stop service, we help Chinese brands go global and international brands enter China.",
+      aboutDesc: "With over a decade in the exhibition industry, HUAZHAN-EXPO has served 300+ shows at home and abroad across electronics, semiconductors, new energy, automotive and biomedicine. With expert planners, global resources and one-stop service, we help Chinese brands go global and international brands enter China.",
       langLabel: "中", hotline: "Hotline", welcome: "Welcome to HUAZHAN-EXPO"
     }
   };
