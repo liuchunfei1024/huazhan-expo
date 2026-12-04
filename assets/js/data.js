@@ -32,7 +32,7 @@
   var STATS = [
     { num: 10, suffix: "+", zh: "年行业深耕", en: "Years of Expertise" },
     { num: 300, suffix: "+", zh: "场展会服务", en: "Exhibitions Served" },
-    { num: 30, suffix: "+", zh: "国全球资源", en: "Countries Covered" },
+    { num: 50, suffix: "+", zh: "国全球资源", en: "Countries Covered" },
     { num: 99.99, suffix: "%", zh: "客户满意度", en: "Client Satisfaction" }
   ];
 
