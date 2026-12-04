@@ -68,9 +68,6 @@
       var loc = lang === "en" ? s.locEn : s.locZh;
       var tag = lang === "en" ? s.tagEn : s.tagZh;
       var date = lang === "en" ? s.dateEn : s.date;
-      var link = s.url
-        ? '<a class="show-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + (lang === "en" ? "Visit" : "官网") + svg(ICONS.ext) + '</a>'
-        : '<a class="show-link" href="#contact">' + esc(t("showBooking")) + svg(ICONS.arrow) + '</a>';
       return '<article class="show-card" style="--cc:' + s.color + '">' +
         '<div class="show-cover"><span class="cover-shape"></span><span class="cover-shape s2"></span>' +
         '<span class="show-tag">' + esc(tag) + '</span>' + (s.hot ? '<span class="show-hot">✦ ' + t("showHot") + '</span>' : "") +
@@ -78,7 +75,7 @@
         '<div class="show-body"><div class="show-date">' + esc(date) + '</div>' +
         '<h3 class="show-title">' + esc(title) + '</h3>' +
         '<p class="show-desc">' + esc(desc) + '</p>' +
-        '<div class="show-foot"><span class="show-loc">' + svg(ICONS.pin) + '<span>' + esc(loc) + '</span></span>' + link + '</div></div></article>';
+        '<div class="show-foot"><span class="show-loc">' + svg(ICONS.pin) + '<span>' + esc(loc) + '</span></span></div></div></article>';
     }).join("");
     observeReveals(grid);
   }
