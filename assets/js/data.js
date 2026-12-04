@@ -29,9 +29,9 @@
   /* ---------- 统计数据 ---------- */
   var STATS = [
     { num: 10, suffix: "+", zh: "年行业深耕", en: "Years of Expertise" },
-    { num: 500, suffix: "+", zh: "场展会服务", en: "Exhibitions Served" },
+    { num: 300, suffix: "+", zh: "场展会服务", en: "Exhibitions Served" },
     { num: 30, suffix: "+", zh: "国全球资源", en: "Countries Covered" },
-    { num: 98, suffix: "%", zh: "客户满意度", en: "Client Satisfaction" }
+    { num: 99.99, suffix: "%", zh: "客户满意度", en: "Client Satisfaction" }
   ];
 
   /* ---------- 核心业务 ---------- */
