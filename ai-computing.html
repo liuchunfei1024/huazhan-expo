@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 算力 · 智算未来 | 深圳市华展时代展览有限公司</title>
+<meta name="description" content="聚焦 AI 算力与人工智能产业：算力基础设施、智算中心、AI 芯片与大模型应用。深圳市华展时代展览有限公司为 AI 企业提供展会参展一站式服务。咨询 13544023133 刘春飞。" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<style>
+:root{--bg:#0a1022;--panel:rgba(24,38,70,.66);--line:rgba(130,175,240,.2);--txt:#eaf2ff;--txt2:#a7b8d8;--txt3:#7789ad;--cyan:#33e1ff;--blue:#5b9cff;--indigo:#9a6bff;--pink:#ff6ab4;--gold:#ffbe4d;--grad:linear-gradient(100deg,#33e1ff,#6aa6ff 40%,#a678ff 75%,#ff7ac1)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Inter","PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 600px at 12% 4%,rgba(51,150,255,.24),transparent 60%),radial-gradient(780px 620px at 88% 16%,rgba(154,90,240,.2),transparent 62%),radial-gradient(760px 560px at 82% 86%,rgba(255,94,168,.12),transparent 60%),var(--bg)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;opacity:.3;background-image:linear-gradient(rgba(130,180,250,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(130,180,250,.07) 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(#000,transparent 85%);-webkit-mask-image:linear-gradient(#000,transparent 85%)}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.topbar{background:linear-gradient(90deg,rgba(10,22,45,.9),rgba(16,32,66,.9),rgba(10,22,45,.9));border-bottom:1px solid rgba(120,170,255,.14);color:var(--txt2);font-size:13px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;height:38px}
+.topbar a{color:var(--cyan);font-weight:600}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#34d399;margin-right:6px}
+header{position:sticky;top:0;z-index:50;background:rgba(8,14,30,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-weight:800;font-size:20px;background:linear-gradient(135deg,#22d3ee,#5b8cff);box-shadow:0 8px 26px rgba(51,150,255,.4)}
+.brand b{display:block;font-size:17px;letter-spacing:.5px}
+.brand b span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{display:block;font-size:11px;color:var(--txt3);letter-spacing:2px}
+.nav-links{display:flex;gap:28px;font-size:14px;color:var(--txt2)}
+.nav-links a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;background:linear-gradient(135deg,#22d3ee,#5b8cff);color:#05122b;box-shadow:0 10px 30px rgba(51,170,255,.32)}
+.btn:hover{transform:translateY(-2px)}
+.hero{padding:90px 0 60px;text-align:center}
+.badge{display:inline-block;padding:7px 18px;border:1px solid rgba(91,156,255,.4);border-radius:100px;font-size:13px;color:var(--cyan);background:rgba(51,225,255,.06);margin-bottom:24px}
+.hero h1{font-size:clamp(32px,5.6vw,56px);line-height:1.2;font-weight:800;letter-spacing:-1px}
+.hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:760px;margin:22px auto 0;color:var(--txt2);font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px}
+.stat{padding:26px 18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);backdrop-filter:blur(8px)}
+.stat b{display:block;font-size:34px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--txt2);font-size:14px}
+section.block{padding:64px 0}
+.sec-h{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.sec-h i{width:4px;height:30px;border-radius:4px;background:var(--grad)}
+.sec-h h2{font-size:clamp(24px,3.4vw,34px);font-weight:750}
+.lead{color:var(--txt2);font-size:16px;max-width:920px}
+.lead p{margin-bottom:16px}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{padding:28px;border:1px solid var(--line);border-radius:16px;background:var(--panel);backdrop-filter:blur(8px);transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(130,200,255,.45)}
+.card .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;margin-bottom:16px;background:linear-gradient(135deg,rgba(51,225,255,.18),rgba(154,107,255,.18))}
+.card h3{font-size:18px;margin-bottom:10px}
+.card p{color:var(--txt2);font-size:14.5px}
+.stack{display:grid;gap:12px}
+.layer{padding:20px 24px;border-radius:12px;border:1px solid var(--line);background:linear-gradient(90deg,rgba(30,50,90,.5),rgba(20,34,64,.4));display:flex;gap:16px;align-items:center}
+.layer .lab{min-width:120px;font-weight:700;color:var(--cyan)}
+.layer p{color:var(--txt2);font-size:14.5px}
+.banner{padding:46px;border-radius:20px;text-align:center;border:1px solid rgba(130,200,255,.3);background:linear-gradient(135deg,rgba(34,90,180,.3),rgba(120,60,180,.26))}
+.banner h3{font-size:clamp(22px,3vw,30px);margin-bottom:12px}
+.banner p{color:var(--txt2)}
+.cta{margin:56px 0 20px;padding:52px 40px;border-radius:22px;text-align:center;border:1px solid rgba(91,156,255,.4);background:linear-gradient(135deg,rgba(34,90,180,.32),rgba(120,60,180,.28))}
+.cta h2{font-size:clamp(24px,3.6vw,36px);margin-bottom:14px}
+.cta p{color:var(--txt2);margin-bottom:26px}
+.cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn.ghost{background:rgba(255,255,255,.08);color:var(--txt);border:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--txt3);font-size:13.5px}
+footer .f{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--cyan)}
+.back{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#22d3ee,#5b8cff);color:#05122b;font-size:20px;box-shadow:0 10px 30px rgba(51,170,255,.4)}
+@media(max-width:900px){.nav-links{display:none}.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.stats,.g3,.g2,.layer{grid-template-columns:1fr}.layer{display:block}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="container"><span>欢迎访问 深圳市华展时代展览有限公司 · HUAZHAN-EXPO 官网</span><span><span class="dot"></span>咨询热线：<a href="tel:13544023133">13544023133</a>（刘春飞）</span></div></div>
+<header><div class="container nav">
+  <a class="brand" href="index.html"><span class="brand-mark">H</span><span><b>HUAZHAN-<span>EXPO</span></b><small>专业展览服务机构</small></span></a>
+  <nav class="nav-links"><a href="index.html">首页</a><a href="#overview">产业概述</a><a href="#infra">算力底座</a><a href="#applications">应用场景</a><a href="#service">参展服务</a></nav>
+  <a class="btn" href="tel:13544023133">获取报价</a>
+</div></header>
+
+<main>
+<div class="container">
+  <section class="hero">
+    <span class="badge">AI COMPUTING · 智算未来</span>
+    <h1>算力驱动 <em>智能时代</em></h1>
+    <p>人工智能正深刻改变产业格局，而算力是 AI 发展的核心底座。从 AI 芯片到智算中心，从大模型到行业应用，深圳市华展时代展览有限公司助力 AI 企业在展会上展示实力、链接生态。</p>
+    <div class="stats">
+      <div class="stat"><b>AI 芯片</b><span>算力核心</span></div>
+      <div class="stat"><b>智算中心</b><span>基础设施</span></div>
+      <div class="stat"><b>大模型</b><span>应用生态</span></div>
+      <div class="stat"><b>一站式</b><span>参展服务</span></div>
+    </div>
+  </section>
+</div>
+
+<section class="block" id="overview"><div class="container">
+  <div class="sec-h"><i></i><h2>产业概述</h2></div>
+  <div class="lead">
+    <p>随着大模型与生成式 AI 的快速发展，算力已成为衡量企业 AI 竞争力的关键指标。智算中心、AI 芯片、高速互联与绿色数据中心构成新一代数字基础设施，支撑着千行百业的智能化转型。</p>
+    <p>在各类电子信息与高新技术展会上，AI 算力相关企业与产品备受关注，成为展示技术实力、寻找产业伙伴的重要窗口。深圳市华展时代展览有限公司熟悉这一领域的参展需求，为 AI 企业提供专业、高效的展会服务。</p>
+  </div>
+  <div class="banner"><h3>让算力被看见，让智能被理解</h3><p>专业的展台呈现，助您在众多参展商中脱颖而出。</p></div>
+</div></section>
+
+<section class="block" id="infra"><div class="container">
+  <div class="sec-h"><i></i><h2>算力产业生态</h2></div>
+  <div class="stack">
+    <div class="layer"><span class="lab">底层硬件</span><p>AI 芯片、GPU/加速卡、服务器与存储设备，构成算力硬件基础。</p></div>
+    <div class="layer"><span class="lab">基础设施</span><p>智算中心、数据中心、高速网络与绿色节能方案，支撑大规模算力调度。</p></div>
+    <div class="layer"><span class="lab">平台软件</span><p>AI 开发框架、算力调度平台、模型训练与推理工具链。</p></div>
+    <div class="layer"><span class="lab">模型算法</span><p>大模型、行业模型与算法能力，释放算力的应用价值。</p></div>
+    <div class="layer"><span class="lab">行业应用</span><p>智能制造、智慧医疗、智能驾驶、智慧城市等场景落地。</p></div>
+  </div>
+</div></section>
+
+<section class="block" id="applications"><div class="container">
+  <div class="sec-h"><i></i><h2>典型应用场景</h2></div>
+  <div class="grid g3">
+    <div class="card"><div class="ico">🏭</div><h3>智能制造</h3><p>AI 质检、预测性维护与生产优化，提升制造效率。</p></div>
+    <div class="card"><div class="ico">🏥</div><h3>智慧医疗</h3><p>影像辅助诊断、药物研发与健康管理创新。</p></div>
+    <div class="card"><div class="ico">🚗</div><h3>智能驾驶</h3><p>自动驾驶算法训练与车路协同的算力支撑。</p></div>
+    <div class="card"><div class="ico">🏙️</div><h3>智慧城市</h3><p>城市治理、交通调度与公共服务的智能化升级。</p></div>
+    <div class="card"><div class="ico">💬</div><h3>智能客服</h3><p>大模型驱动的自然语言交互与服务自动化。</p></div>
+    <div class="card"><div class="ico">🎬</div><h3>内容创作</h3><p>生成式 AI 赋能图文、视频与创意设计生产。</p></div>
+  </div>
+</div></section>
+
+<section class="block" id="service"><div class="container">
+  <div class="sec-h"><i></i><h2>我们为 AI 企业提供</h2></div>
+  <div class="grid g3">
+    <div class="card"><div class="ico">🏢</div><h3>精准展位推荐</h3><p>结合 AI 产业链位置，推荐契合的展会与展区。</p></div>
+    <div class="card"><div class="ico">🎨</div><h3>科技感展台设计</h3><p>以未来感与专业度并重的展台设计，凸显技术实力。</p></div>
+    <div class="card"><div class="ico">🖥️</div><h3>演示环境搭建</h3><p>协助规划产品演示区与互动体验，让技术直观可感。</p></div>
+    <div class="card"><div class="ico">🖨️</div><h3>技术物料制作</h3><p>白皮书、展板、宣传册等专业物料统一制作。</p></div>
+    <div class="card"><div class="ico">🛂</div><h3>商务签证办理</h3><p>海外参展与客户来访的签证咨询与材料服务。</p></div>
+    <div class="card"><div class="ico">🤝</div><h3>产业对接支持</h3><p>协助对接产业链伙伴、客户与投资机构。</p></div>
+  </div>
+</div></section>
+
+<section class="container">
+  <div class="cta">
+    <h2>让 AI 实力，在展会上被看见</h2>
+    <p>告诉我们您的方向与展品，定制专属参展方案。</p>
+    <div class="btns">
+      <a class="btn" href="tel:13544023133">📞 致电 13544023133（刘春飞）</a>
+      <a class="btn ghost" href="mailto:1491581119@qq.com">✉️ 发送邮件咨询</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="container f">
+  <span>© <span id="y"></span> 深圳市华展时代展览有限公司 · HUAZHAN-EXPO 版权所有</span>
+  <span>联系人：刘春飞 13544023133 · <a href="mailto:1491581119@qq.com">1491581119@qq.com</a> · <a href="index.html">返回首页</a></span>
+</div></footer>
+<a class="back" href="#" aria-label="返回顶部">↑</a>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

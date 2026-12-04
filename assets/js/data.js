@@ -20,10 +20,10 @@
 
   /* ---------- 友情链接 ---------- */
   var FRIENDLINKS = [
-    { zh: "华展搭建", en: "HUAZHAN Booth Build", url: "https://stand3dmaker.com", descZh: "3D 展台设计与搭建", descEn: "3D booth design & build", tag: "3D" },
-    { zh: "消费电子展", en: "Consumer Electronics Show", url: "https://szcee.com", descZh: "深圳国际消费电子展", descEn: "Shenzhen Consumer Electronics", tag: "CE" },
-    { zh: "中国电子信息博览会", en: "CITE", url: "https://cite2027.com", descZh: "CITE 2027 官方站", descEn: "CITE 2027 Official", tag: "CITE" },
-    { zh: "中国西部电子展", en: "West China Electronics", url: "https://weieexpo.com", descZh: "西部电子信息产业展", descEn: "Western Electronics Expo", tag: "WEIE" }
+    { zh: "关于我们", en: "About Us", url: "about.html", descZh: "了解华展时代 · 专业展览服务机构", descEn: "Learn about Huazhan Times Exhibition", tag: "ABT" },
+    { zh: "电子信息博览会", en: "CITE Expo", url: "cite.html", descZh: "中国电子信息博览会 · 参展服务", descEn: "China Information Technology Expo", tag: "CITE" },
+    { zh: "高交会", en: "High-Tech Fair", url: "htc.html", descZh: "中国国际高新技术成果交易会", descEn: "China High-Tech Fair", tag: "HTC" },
+    { zh: "AI 算力", en: "AI Computing", url: "ai-computing.html", descZh: "算力驱动智能时代 · 智算未来", descEn: "AI computing powers the intelligent era", tag: "AI" }
   ];
 
   /* ---------- 统计数据 ---------- */
