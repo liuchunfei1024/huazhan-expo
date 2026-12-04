@@ -22,7 +22,8 @@ a{color:inherit;text-decoration:none}
 header{position:sticky;top:0;z-index:50;background:rgba(8,14,30,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-weight:800;font-size:20px;background:linear-gradient(135deg,#22d3ee,#5b8cff);box-shadow:0 8px 26px rgba(51,150,255,.4)}
+.brand-mark{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;box-shadow:0 8px 26px rgba(51,150,255,.4);overflow:hidden;flex-shrink:0}
+.brand-mark img{width:100%;height:100%;display:block}
 .brand b{display:block;font-size:17px;letter-spacing:.5px}
 .brand b span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .brand small{display:block;font-size:11px;color:var(--txt3);letter-spacing:2px}
@@ -77,7 +78,7 @@ footer a{color:var(--cyan)}
 <body>
 <div class="topbar"><div class="container"><span>欢迎访问 深圳市华展时代展览有限公司 · HUAZHAN-EXPO 官网</span><span><span class="dot"></span>咨询热线：<a href="tel:13544023133">13544023133</a>（刘春飞）</span></div></div>
 <header><div class="container nav">
-  <a class="brand" href="index.html"><span class="brand-mark">H</span><span><b>HUAZHAN-<span>EXPO</span></b><small>专业展览服务机构</small></span></a>
+  <a class="brand" href="index.html"><span class="brand-mark"><img src="logo.svg" alt="华展时代" width="40" height="40" /></span><span><b>HUAZHAN-<span>EXPO</span></b><small>专业展览服务机构</small></span></a>
   <nav class="nav-links"><a href="index.html">首页</a><a href="#about">展会简介</a><a href="#highlight">展会亮点</a><a href="#zones">展区设置</a><a href="#service">参展服务</a></nav>
   <a class="btn" href="tel:13544023133">获取报价</a>
 </div></header>
