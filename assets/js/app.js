@@ -68,7 +68,7 @@
       var loc = lang === "en" ? s.locEn : s.locZh;
       var tag = lang === "en" ? s.tagEn : s.tagZh;
       var date = lang === "en" ? s.dateEn : s.date;
-      return '<article class="show-card" style="--cc:' + s.color + '">' +
+      var card = '<article class="show-card" style="--cc:' + s.color + '">' +
         '<div class="show-cover"><span class="cover-shape"></span><span class="cover-shape s2"></span>' +
         '<span class="show-tag">' + esc(tag) + '</span>' + (s.hot ? '<span class="show-hot">✦ ' + t("showHot") + '</span>' : "") +
         '<span class="show-badge">' + svg(ICONS.pin) + esc(loc) + '</span></div>' +
@@ -76,6 +76,10 @@
         '<h3 class="show-title">' + esc(title) + '</h3>' +
         '<p class="show-desc">' + esc(desc) + '</p>' +
         '<div class="show-foot"><span class="show-loc">' + svg(ICONS.pin) + '<span>' + esc(loc) + '</span></span></div></div></article>';
+      if (s.url) {
+        return '<a class="show-card-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" style="--cc:' + s.color + '">' + card + '</a>';
+      }
+      return card;
     }).join("");
     observeReveals(grid);
   }
