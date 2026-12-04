@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="HUAZHAN-EXPO 华展时代标志">
   <defs>
     <linearGradient id="hz" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.52" stop-color="#5b8cff"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#0284c7"/>
     </linearGradient>
   </defs>
   <rect width="48" height="48" rx="12" fill="url(#hz)"/>
-  <path d="M15 21v18M33 21v18M15 30h18" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M24 6.5l1.9 4.6 4.6 1.9-4.6 1.9L24 19.5l-1.9-4.6-4.6-1.9 4.6-1.9z" fill="#ffffff"/>
+  <path d="M9 30Q24 11 39 30" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M14 26v15M24 21v20M34 26v15" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M11 42h26" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
 </svg>
