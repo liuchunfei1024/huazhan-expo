@@ -297,6 +297,9 @@ button,input,select,textarea{font-family:inherit;font-size:inherit}
 .ci-icon svg{width:20px;height:20px;fill:none;stroke:var(--cyan);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ci-item small{display:block;font-size:11px;color:var(--txt-3)}
 .ci-item strong{font-size:14.5px;font-weight:600}
+.ci-item-addr{min-width:0}
+.ci-item-addr>div{min-width:0}
+.ci-item-addr strong{font-size:13px;line-height:1.5;word-break:break-all}
 .ci-item a:hover{color:var(--cyan)}
 .ci-direct{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line-strong);font-size:13px;color:var(--txt-2)}
 .ci-direct a{display:block;font-size:24px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-top:4px}
@@ -344,6 +347,7 @@ button,input,select,textarea{font-family:inherit;font-size:inherit}
 .footer-contact-mini{display:flex;gap:10px;font-size:13px;flex-wrap:wrap}
 .footer-contact-mini a{color:var(--cyan)}
 .footer-contact-mini span{color:var(--txt-3)}
+.footer-address{color:var(--txt-3);font-size:12.5px;line-height:1.6;margin:12px 0 0;max-width:320px}
 .footer-col h4{font-size:14px;margin-bottom:18px;position:relative;padding-left:14px}
 .footer-col h4::before{content:"";position:absolute;left:0;top:5px;height:14px;width:3px;border-radius:2px;background:var(--grad)}
 .footer-links{display:flex;flex-direction:column;gap:10px}
