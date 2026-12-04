@@ -21,7 +21,7 @@
   /* ---------- 友情链接 ---------- */
   var FRIENDLINKS = [
     { zh: "国际智算生态博览会", en: "AI Computing Ecosystem Expo", url: "components-expo.html", descZh: "深圳国际电子元器件展览会 · 2027年10月27-29日", descEn: "Shenzhen Electronic Components Expo · Oct 27–29, 2027", tag: "AI" },
-    { zh: "中国电子信息博览会", en: "China Electronic Information Expo", url: "cite.html", descZh: "中国电子信息博览会 · 参展服务", descEn: "China Information Technology Expo", tag: "CITE" },
+    { zh: "中国电子信息博览会", en: "China Electronic Information Expo", url: "https://cef-expo.app.workbuddy.host/?sharecode=Y23OI537HW", descZh: "中国电子信息博览会 · 参展服务", descEn: "China Information Technology Expo", tag: "CITE" },
     { zh: "中国国际高新技术成果交易会", en: "China High-Tech Fair", url: "htc.html", descZh: "高新技术领域知名盛会", descEn: "Premier high-tech industry event", tag: "HTC" },
     { zh: "AI算力产业大会", en: "AI Computing Industry Conference", url: "ai-computing.html", descZh: "算力驱动智能时代 · 智算未来", descEn: "AI computing powers the intelligent era", tag: "AI" },
     { zh: "深圳市计算机行业协会", en: "Shenzhen Computer Industry Association", url: "", descZh: "行业合作伙伴", descEn: "Industry partner", tag: "计协", static: true },
