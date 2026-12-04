@@ -179,8 +179,15 @@
     });
   }, { threshold: 0.4 }) : null;
   function animateCount(el) {
-    var target = parseInt(el.getAttribute("data-num"), 10), cur = 0, step = Math.max(1, Math.ceil(target / 45));
-    function tick() { cur += step; if (cur >= target) { el.textContent = target; return; } el.textContent = cur; requestAnimationFrame(tick); }
+    var raw = el.getAttribute("data-num"), target = parseFloat(raw, 10), cur = 0;
+    var decimals = (raw.split(".")[1] || "").length;
+    var step = Math.max(decimals ? 0.1 : 1, target / 45);
+    function tick() {
+      cur += step;
+      if (cur >= target) { el.textContent = target.toFixed(decimals); return; }
+      el.textContent = cur.toFixed(decimals);
+      requestAnimationFrame(tick);
+    }
     requestAnimationFrame(tick);
   }
   function watchCount() {
