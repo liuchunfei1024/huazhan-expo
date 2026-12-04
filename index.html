@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>深圳市华展时代展览有限公司 | HUAZHAN-EXPO · 一站式展览服务</title>
+  <meta name="description" content="深圳市华展时代展览有限公司（HUAZHAN-EXPO）：国内外展位预订、展位设计搭建、广告制作、商务签证一站式专业展览服务。深耕行业十余年，服务全球500+参展企业。咨询热线 13544023133（刘春飞）。" />
+  <meta name="keywords" content="华展时代展览,HUAZHAN-EXPO,深圳展览公司,展位预订,展位设计搭建,海外展会,商务签证,CITE2027,电子信息博览会" />
+  <meta name="theme-color" content="#050912" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="HUAZHAN-EXPO · 深圳市华展时代展览有限公司" />
+  <meta property="og:title" content="HUAZHAN-EXPO · 链接全球展会，赋能品牌未来" />
+  <meta property="og:description" content="国内外展位预订、展位设计搭建、广告制作、签证办理一站式专业展览服务。" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://huazhan-expo.cn/" />
+  <link rel="canonical" href="https://huazhan-expo.cn/" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HUAZHAN-EXPO · 链接全球展会，赋能品牌未来" />
+  <meta name="twitter:description" content="一站式专业展览服务：展位预订、设计搭建、广告制作、签证办理。" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- JSON-LD LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "深圳市华展时代展览有限公司",
+    "alternateName": "Shenzhen Huazhan Times Exhibition Co., Ltd.",
+    "url": "https://huazhan-expo.cn/",
+    "telephone": "+86-13544023133",
+    "email": "1491581119@qq.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "深圳",
+      "addressRegion": "广东",
+      "addressCountry": "CN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+86-13544023133",
+      "email": "1491581119@qq.com",
+      "contactType": "customer service",
+      "areaServed": ["CN", "US", "DE", "JP", "SG"],
+      "availableLanguage": ["Chinese", "English"]
+    },
+    "description": "一站式专业展览服务：国内外展位预订、展位设计搭建、广告制作、商务签证办理。"
+  }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- 滚动进度条 -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- 光标光晕 -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- 粒子背景画布 -->
+  <canvas id="particleCanvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- 顶部公告栏 -->
+  <div class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-welcome" data-i18n="welcome">欢迎访问 HUAZHAN-EXPO 官网</span>
+      <div class="topbar-right">
+        <span class="topbar-hotline"><i class="dot-pulse"></i><span data-i18n="hotline">咨询热线</span>：<a href="tel:13544023133">13544023133</a>（刘春飞）</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 导航栏 -->
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="HUAZHAN-EXPO Home">
+        <span class="brand-mark"><span class="brand-mark-inner">H</span></span>
+        <span class="brand-text">
+          <strong>HUAZHAN-<span>EXPO</span></strong>
+          <small data-i18n="brandSub">专业展览服务机构</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home" data-i18n="navHome">首页</a>
+        <a href="#services" data-i18n="navService">核心业务</a>
+        <a href="#exhibitions" data-i18n="navShows">热门展会</a>
+        <a href="#about" data-i18n="navWhy">关于华展</a>
+        <a href="#process" data-i18n="navProcess">服务流程</a>
+        <a href="#contact" data-i18n="navContact">联系我们</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language"><span data-i18n="langLabel">EN</span></button>
+        <a href="#contact" class="btn btn-primary btn-sm nav-quote" data-i18n="navGetQuote">获取报价</a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 移动端菜单 -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <a href="#home" data-i18n="navHome">首页</a>
+      <a href="#services" data-i18n="navService">核心业务</a>
+      <a href="#exhibitions" data-i18n="navShows">热门展会</a>
+      <a href="#about" data-i18n="navWhy">关于华展</a>
+      <a href="#process" data-i18n="navProcess">服务流程</a>
+      <a href="#contact" data-i18n="navContact">联系我们</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-kicker"><span class="kicker-line"></span><span data-i18n="heroKicker">HUAZHAN-EXPO · 连接世界的展览桥梁</span></div>
+          <h1 class="hero-title">
+            <span class="title-line" data-i18n="heroTitle1">链接全球展会</span>
+            <span class="title-line gradient-text" data-i18n="heroTitle2">赋能品牌未来</span>
+          </h1>
+          <p class="hero-type">
+            <span data-i18n="heroTypePrefix">一站式</span>
+            <span class="type-role"><span id="typeWriter"></span><span class="type-cursor"></span></span>
+            <span data-i18n="heroTypeSuffix">专家</span>
+          </p>
+          <p class="hero-desc" data-i18n="heroDesc">深耕展览行业十余年，为国内外企业提供从展位预订、创意设计到现场搭建、商务签证的一站式专业展览服务。</p>
+          <div class="hero-actions">
+            <a href="#exhibitions" class="btn btn-primary"><span data-i18n="heroCta1">浏览热门展会</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4"/></svg></a>
+            <a href="#contact" class="btn btn-ghost"><span data-i18n="heroCta2">立即获取报价</span></a>
+          </div>
+          <div class="hero-trusted">
+            <div class="avatars" aria-hidden="true"><span>H</span><span>U</span><span>A</span><span>N</span></div>
+            <span data-i18n="heroTrusted">信赖之选 · 服务全球 500+ 参展企业</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit-ring ring-1"></div>
+          <div class="orbit-ring ring-2"></div>
+          <div class="orbit-ring ring-3"></div>
+          <div class="orbit-core">
+            <svg viewBox="0 0 100 100"><defs><linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs><path d="M50 12 L82 30 L82 70 L50 88 L18 70 L18 30 Z" fill="none" stroke="url(#coreGrad)" stroke-width="2"/><path d="M50 30 L67 40 L67 60 L50 70 L33 60 L33 40 Z" fill="url(#coreGrad)" opacity=".25"/><circle cx="50" cy="50" r="6" fill="url(#coreGrad)"/></svg>
+          </div>
+          <div class="orbit-dot dot-a"></div>
+          <div class="orbit-dot dot-b"></div>
+          <div class="orbit-dot dot-c"></div>
+          <div class="float-card fc-1"><span class="fc-icon">✦</span><div><b>500+</b><small data-i18n="statExh">展会服务</small></div></div>
+          <div class="float-card fc-2"><span class="fc-icon glow">✦</span><div><b>30+</b><small data-i18n="statCountry">覆盖国家</small></div></div>
+          <div class="float-card fc-3"><span class="fc-icon">✦</span><div><b>98%</b><small data-i18n="statHappy">客户满意</small></div></div>
+        </div>
+      </div>
+      <a href="#services" class="scroll-hint" aria-label="Scroll down"><span class="mouse"><span class="wheel"></span></span><span data-i18n="scrollHint">向下探索</span></a>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats-band">
+      <div class="container stats-grid" id="statsGrid"></div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker" data-i18n="svcKicker">OUR SERVICES</span>
+          <h2 class="sec-title" data-i18n="svcTitle">核心业务</h2>
+          <p class="sec-sub" data-i18n="svcSub">五大业务板块，覆盖参展全流程</p>
+          <div class="sec-bar"></div>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ EXHIBITIONS ============ -->
+    <section class="section exhibitions" id="exhibitions">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker" data-i18n="showsKicker">LATEST EXHIBITIONS</span>
+          <h2 class="sec-title" data-i18n="showsTitle">热门展会</h2>
+          <p class="sec-sub" data-i18n="showsSub">精选国内外优质展会，把握每一个商业机遇</p>
+          <div class="sec-bar"></div>
+        </div>
+        <div class="filter-bar reveal" id="filterBar">
+          <button class="filter-btn active" data-filter="all" data-i18n="filterAll">全部</button>
+          <button class="filter-btn" data-filter="domestic" data-i18n="filterDomestic">国内展会</button>
+          <button class="filter-btn" data-filter="overseas" data-i18n="filterOverseas">海外展会</button>
+        </div>
+        <div class="shows-grid" id="showsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ WHY / ABOUT ============ -->
+    <section class="section why" id="about">
+      <div class="why-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="sec-head reveal light">
+          <span class="sec-kicker" data-i18n="whyKicker">WHY CHOOSE US</span>
+          <h2 class="sec-title" data-i18n="whyTitle">为什么选择华展时代</h2>
+          <p class="sec-sub" data-i18n="whySub">以专业铸就品质，以服务赢得信赖</p>
+          <div class="sec-bar"></div>
+        </div>
+        <div class="why-grid" id="whyGrid"></div>
+        <div class="about-card reveal">
+          <div class="about-card-text">
+            <span class="about-badge">HUAZHAN-EXPO · SINCE 2010</span>
+            <h3 data-i18n="aboutTitle">十余年专注，只为每一次精彩亮相</h3>
+            <p data-i18n="aboutDesc">深圳市华展时代展览有限公司深耕展览行业十余年，累计服务 500+ 场国内外展会，业务覆盖电子、半导体、新能源、汽车、生物医药等多个领域。我们以专业的策划团队、全球化的展会资源与贴心的一站式服务，助力中国企业走向世界，也助力海外品牌走进中国。</p>
+            <a href="#contact" class="btn btn-primary"><span data-i18n="navContact">联系我们</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4"/></svg></a>
+          </div>
+          <div class="about-card-visual" aria-hidden="true">
+            <div class="acv-circle"></div>
+            <div class="acv-word">HUAZHAN</div>
+            <span class="acv-star s1">✦</span><span class="acv-star s2">✦</span><span class="acv-star s3">✦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker" data-i18n="processKicker">HOW IT WORKS</span>
+          <h2 class="sec-title" data-i18n="processTitle">服务流程</h2>
+          <p class="sec-sub" data-i18n="processSub">简单四步，让参展变得轻松高效</p>
+          <div class="sec-bar"></div>
+        </div>
+        <div class="process-track" id="processTrack"></div>
+      </div>
+    </section>
+
+    <!-- ============ FORM / CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="sec-head reveal light">
+          <span class="sec-kicker" data-i18n="formKicker">GET IN TOUCH</span>
+          <h2 class="sec-title" data-i18n="formTitle">开启您的参展之旅</h2>
+          <p class="sec-sub" data-i18n="formSub">填写下方信息，我们将在 24 小时内与您联系，提供专属参展方案。</p>
+          <div class="sec-bar"></div>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <div class="ci-heading">
+              <h3 data-i18n="footContact">联系方式</h3>
+              <p data-i18n="formNote">您的信息仅用于业务联系，我们严格保密。</p>
+            </div>
+            <div class="ci-list">
+              <div class="ci-item"><div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><div><small data-i18n="cPerson">联系人</small><strong data-i18n="cPersonVal">刘春飞 / Mr. Liu</strong></div></div>
+              <div class="ci-item"><div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small data-i18n="cPhone">联系电话</small><strong><a href="tel:13544023133">13544023133</a></strong></div></div>
+              <div class="ci-item"><div class="ci-icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div><div><small data-i18n="cEmail">电子邮箱</small><strong><a href="mailto:1491581119@qq.com">1491581119@qq.com</a></strong></div></div>
+              <div class="ci-item"><div class="ci-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div><div><small data-i18n="cWeb">官方网站</small><strong><a href="https://huazhan-expo.cn" target="_blank" rel="noopener noreferrer">huazhan-expo.cn</a></strong></div></div>
+            </div>
+            <div class="ci-direct">
+              <span data-i18n="directCall">或直接致电</span>
+              <a href="tel:13544023133">13544023133</a>
+            </div>
+          </div>
+
+          <form class="quote-form reveal" id="quoteForm" novalidate>
+            <div class="form-row">
+              <div class="field"><label for="fName" data-i18n="formName">您的姓名</label><input type="text" id="fName" name="name" required autocomplete="name" placeholder="张三 / John" /></div>
+              <div class="field"><label for="fCompany" data-i18n="formCompany">公司名称</label><input type="text" id="fCompany" name="company" autocomplete="organization" placeholder="深圳XX科技有限公司" /></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label for="fPhone" data-i18n="formPhone">联系电话</label><input type="tel" id="fPhone" name="phone" required autocomplete="tel" placeholder="13800000000" /></div>
+              <div class="field"><label for="fEmail" data-i18n="formEmail">电子邮箱</label><input type="email" id="fEmail" name="email" autocomplete="email" placeholder="name@company.com" /></div>
+            </div>
+            <div class="field"><label for="fService" data-i18n="formService">意向服务</label><div class="select-wrap"><select id="fService" name="service"><option value="" data-i18n="formServicePh">请选择服务类型</option></select><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></div></div>
+            <div class="field"><label for="fMessage" data-i18n="formMessage">需求描述</label><textarea id="fMessage" name="message" rows="4" data-i18n-ph="formMessagePh" placeholder="简要描述您的参展需求、目标展会或预算……"></textarea></div>
+            <!-- 蜜罐字段（对访客隐藏，用于拦截机器人） -->
+            <div class="hp-field" aria-hidden="true"><label for="fWebsite">Website</label><input type="text" id="fWebsite" name="website" tabindex="-1" autocomplete="off" /></div>
+            <label class="agree-line"><input type="checkbox" id="fAgree" name="agree" required /><span class="checkbox-custom"></span><span data-i18n="formAgree">我同意华展时代展览使用以上信息与我联系</span></label>
+            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn"><span data-i18n="formSubmit">提交需求</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4"/></svg></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FRIEND LINKS ============ -->
+    <section class="section links" id="partners">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">PARTNERS</span>
+          <h2 class="sec-title" data-i18n="linksTitle">友情链接</h2>
+          <p class="sec-sub" data-i18n="linksSub">合作伙伴与行业平台</p>
+          <div class="sec-bar"></div>
+        </div>
+        <div class="links-grid" id="linksGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand-col">
+          <a class="brand" href="#home">
+            <span class="brand-mark"><span class="brand-mark-inner">H</span></span>
+            <span class="brand-text"><strong>HUAZHAN-<span>EXPO</span></strong><small data-i18n="brandSub">专业展览服务机构</small></span>
+          </a>
+          <p data-i18n="footAbout">专注国内外展会服务、展位设计搭建、广告制作与签证办理，为企业提供一站式展览解决方案。</p>
+          <div class="footer-contact-mini">
+            <a href="tel:13544023133">13544023133</a><span>·</span><a href="mailto:1491581119@qq.com">1491581119@qq.com</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4 data-i18n="footQuick">快速导航</h4><div class="footer-links" id="footNav"></div></div>
+        <div class="footer-col"><h4 data-i18n="footService">业务范围</h4><div class="footer-links" id="footServices"></div></div>
+        <div class="footer-col"><h4 data-i18n="footPartner">合作伙伴</h4><div class="footer-links" id="footPartners"></div></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> HUAZHAN-EXPO · <span data-i18n="footRights">版权所有</span> · huazhan-expo.cn</p>
+        <a href="#home" class="back-top"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V5M6 9l4-4 4 4"/></svg><span data-i18n="footBackTop">返回顶部</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 提交成功弹层 -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <div class="toast-icon" id="toastIcon">✓</div>
+    <div><strong id="toastTitle"></strong><p id="toastMsg"></p></div>
+    <button type="button" id="toastClose" aria-label="Close">×</button>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
