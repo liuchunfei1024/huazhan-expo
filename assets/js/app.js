@@ -98,15 +98,12 @@
 
   function renderLinks() {
     var grads = ["linear-gradient(135deg,#22d3ee,#5b8cff)", "linear-gradient(135deg,#f472b6,#a78bfa)", "linear-gradient(135deg,#e8c65a,#f0a630)", "linear-gradient(135deg,#34d399,#22d3ee)", "linear-gradient(135deg,#818cf8,#38bdf8)", "linear-gradient(135deg,#f0a630,#f472b6)"];
-    $("#linksGrid").innerHTML = D.FRIENDLINKS.map(function (f, i) {
+    $("#linksGrid").innerHTML = D.FRIENDLINKS.filter(function (f) { return !f.static; }).map(function (f, i) {
       var grad = grads[i % grads.length];
-      var inner = '<span class="link-logo">' + esc(f.tag) + '</span>' +
-        '<span><h4>' + esc(lang === "en" ? f.en : f.zh) + '</h4><small>' + esc(lang === "en" ? f.descEn : f.descZh) + '</small></span>';
-      if (f.static) {
-        return '<div class="link-card link-card-static reveal" style="--lgrad:' + grad + '">' + inner + '</div>';
-      }
       return '<a class="link-card reveal" href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer" style="--lgrad:' + grad + '">' +
-        inner + '<span class="link-arrow">' + svg(ICONS.ext) + '</span></a>';
+        '<span class="link-logo">' + esc(f.tag) + '</span>' +
+        '<span><h4>' + esc(lang === "en" ? f.en : f.zh) + '</h4><small>' + esc(lang === "en" ? f.descEn : f.descZh) + '</small></span>' +
+        '<span class="link-arrow">' + svg(ICONS.ext) + '</span></a>';
     }).join("");
   }
 
