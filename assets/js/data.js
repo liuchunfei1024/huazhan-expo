@@ -147,7 +147,7 @@
       cAddrVal: "深圳市龙华区民治街道港深国际中心B11-02",
       aboutTitle: "十余年专注，只为每一次精彩亮相",
       aboutDesc: "深圳市华展时代展览有限公司深耕展览行业十余年，累计服务 300+ 场国内外展会，业务覆盖电子、半导体、新能源、汽车、生物医药等多个领域，并重点布局 AI 算力、液冷散热、AI 服务器等新兴赛道。我们以专业的策划团队、全球化的展会资源与贴心的一站式服务，助力中国企业走向世界，也助力海外品牌走进中国。",
-      langLabel: "EN", hotline: "咨询热线", welcome: "欢迎访问 HUAZHAN-EXPO 官网"
+      langLabel: "EN", hotline: "咨询热线", welcome: "欢迎访问深圳市华展时代展览有限公司"
     },
     en: {
       brandSub: "Professional Exhibition Services",
@@ -186,7 +186,7 @@
       cAddrVal: "B11-02, Gangshen International Center, Minzhi Subdistrict, Longhua District, Shenzhen",
       aboutTitle: "A Decade of Focus, Every Appearance Counts",
       aboutDesc: "With over a decade in the exhibition industry, HUAZHAN-EXPO has served 300+ shows at home and abroad across electronics, semiconductors, new energy, automotive and biomedicine, with a strong focus on emerging sectors such as AI computing, liquid cooling and AI servers. With expert planners, global resources and one-stop service, we help Chinese brands go global and international brands enter China.",
-      langLabel: "中", hotline: "Hotline", welcome: "Welcome to HUAZHAN-EXPO"
+      langLabel: "中", hotline: "Hotline", welcome: "Welcome to Shenzhen Huazhan Times Exhibition Co., Ltd."
     }
   };
 
