@@ -84,7 +84,7 @@
       descEn: "Electronic components expo linked with AI computing and data center cooling, covering semiconductors and connectors." },
     { type: "domestic", hot: false, date: "2027-11-15 至 11-17", dateEn: "Nov 15–17, 2027",
       zh: "中国国际高新技术成果交易会（高交会）", en: "China Hi-Tech Fair (HTC)",
-      locZh: "深圳会展中心（福田）", locEn: "Shenzhen Convention & Exhibition Center (Futian)",
+      locZh: "深圳国际会展中心（宝安）", locEn: "Shenzhen World Exhibition & Convention Center (Bao'an)",
       tagZh: "高新技术", tagEn: "Hi-Tech", color: "#34d399",
       descZh: "中国知名的高新技术产业盛会，集成果展示、技术交易、项目投资与产业合作于一体。",
       descEn: "A leading hi-tech fair integrating exhibition, technology trading, investment and industry cooperation." }
