@@ -142,8 +142,9 @@
       footQuick: "快速导航", footService: "业务范围", footPartner: "合作伙伴", footContact: "联系方式",
       footRights: "版权所有", footBackTop: "返回顶部",
       statExh: "展会服务", statCountry: "覆盖国家", statHappy: "客户满意",
-      cPerson: "联系人", cPhone: "联系电话", cEmail: "电子邮箱", cWeb: "官方网站",
+      cPerson: "联系人", cPhone: "联系电话", cEmail: "电子邮箱", cWeb: "官方网站", cAddr: "公司地址",
       cPersonVal: "刘春飞 / Mr. Liu",
+      cAddrVal: "深圳市龙华区民治街道新牛路港深国际中心11楼B11-02",
       aboutTitle: "十余年专注，只为每一次精彩亮相",
       aboutDesc: "深圳市华展时代展览有限公司深耕展览行业十余年，累计服务 300+ 场国内外展会，业务覆盖电子、半导体、新能源、汽车、生物医药等多个领域，并重点布局 AI 算力、液冷散热、AI 服务器等新兴赛道。我们以专业的策划团队、全球化的展会资源与贴心的一站式服务，助力中国企业走向世界，也助力海外品牌走进中国。",
       langLabel: "EN", hotline: "咨询热线", welcome: "欢迎访问 HUAZHAN-EXPO 官网"
@@ -180,8 +181,9 @@
       footQuick: "Quick Links", footService: "Services", footPartner: "Partners", footContact: "Contact",
       footRights: "All rights reserved", footBackTop: "Back to top",
       statExh: "Exhibitions", statCountry: "Countries", statHappy: "Satisfaction",
-      cPerson: "Contact", cPhone: "Phone", cEmail: "E-mail", cWeb: "Website",
+      cPerson: "Contact", cPhone: "Phone", cEmail: "E-mail", cWeb: "Website", cAddr: "Address",
       cPersonVal: "Mr. Liu / 刘春飞",
+      cAddrVal: "B11-02, 11/F, Gangshen International Center, Xinniu Road, Minzhi Subdistrict, Longhua District, Shenzhen",
       aboutTitle: "A Decade of Focus, Every Appearance Counts",
       aboutDesc: "With over a decade in the exhibition industry, HUAZHAN-EXPO has served 300+ shows at home and abroad across electronics, semiconductors, new energy, automotive and biomedicine, with a strong focus on emerging sectors such as AI computing, liquid cooling and AI servers. With expert planners, global resources and one-stop service, we help Chinese brands go global and international brands enter China.",
       langLabel: "中", hotline: "Hotline", welcome: "Welcome to HUAZHAN-EXPO"
