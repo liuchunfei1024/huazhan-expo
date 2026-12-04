@@ -64,13 +64,13 @@
 
   /* ---------- 热门展会 ---------- */
   var EXHIBITIONS = [
-    { type: "domestic", hot: true, date: "2027-04", dateEn: "Apr 2027",
-      zh: "中国电子信息博览会（CITE）", en: "China Electronic Information Expo (CITE)",
+    { type: "domestic", hot: true, date: "2027-04-09 至 04-11", dateEn: "Apr 09–11, 2027",
+      zh: "中国电子信息博览会（深圳）", en: "China Electronic Information Expo (Shenzhen)",
       locZh: "深圳会展中心（福田）", locEn: "Shenzhen Convention & Exhibition Center (Futian)",
       tagZh: "电子信息", tagEn: "Electronics", color: "#22d3ee",
       descZh: "国家级电子信息产业盛会，聚焦集成电路、新型显示、人工智能与 5G 通信等前沿领域。",
       descEn: "A national-level expo covering integrated circuits, displays, AI and 5G communications." },
-    { type: "domestic", hot: true, date: "2027-07", dateEn: "Jul 2027",
+    { type: "domestic", hot: true, date: "2027-07-07 至 07-09", dateEn: "Jul 07–09, 2027",
       zh: "中国电子信息博览会（成都）", en: "China Electronic Information Expo (Chengdu)",
       locZh: "成都世纪城新国际会展中心", locEn: "Chengdu Century City New Int'l Convention Center",
       tagZh: "电子信息", tagEn: "Electronics", color: "#818cf8",
