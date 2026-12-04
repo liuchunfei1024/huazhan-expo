@@ -224,6 +224,8 @@ button,input,select,textarea{font-family:inherit;font-size:inherit}
 .filter-btn:hover{color:#fff;border-color:var(--blue)}
 .filter-btn.active{background:var(--grad);color:#04121f;border-color:transparent;box-shadow:0 8px 24px rgba(91,140,255,.3)}
 .shows-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.show-card-link{display:block;height:100%;text-decoration:none;color:inherit;cursor:pointer;border-radius:var(--r)}
+.show-card-link .show-card{height:100%;cursor:pointer}
 .show-card{position:relative;border-radius:var(--r);overflow:hidden;background:var(--panel-solid);border:1px solid var(--line);transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column}
 .show-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
 .show-card.hiding{animation:cardOut .35s forwards}
